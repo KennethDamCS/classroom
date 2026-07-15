@@ -8,8 +8,6 @@
       <change afterPath="$PROJECT_DIR$/classroom-frontend/src/pages/dashboard.tsx" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/classroom-frontend/src/pages/subjects/create.tsx" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/classroom-frontend/src/pages/subjects/list.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/index.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/classroom-frontend/src/App.css" beforeDir="false" afterPath="$PROJECT_DIR$/classroom-frontend/src/App.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/classroom-frontend/src/App.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/classroom-frontend/src/App.tsx" afterDir="false" />
     </list>
@@ -150,7 +148,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1784131209602</updated>
-      <workItem from="1784131210786" duration="2462000" />
+      <workItem from="1784131210786" duration="2781000" />
     </task>
     <servers />
   </component>
